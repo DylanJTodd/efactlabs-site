@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://efactlabs.com/sitemap.xml

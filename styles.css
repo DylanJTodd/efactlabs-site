@@ -43,7 +43,7 @@ a{color:inherit}
 .live .pin{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;background:#e6f2ea}
 .live .panel{position:absolute;inset:0;min-height:0;background:none;pointer-events:none;will-change:opacity}
 .live .panel .say>*{pointer-events:auto}
-.live .panel:not(:first-of-type){visibility:hidden}
+.live article.panel{visibility:hidden}
 .three{border-collapse:collapse;margin-top:26px;width:100%;font-size:17px}
 .three th,.three td{text-align:left;padding:13px 12px 13px 0;border-top:1px solid rgb(253 243 228/.25);font-weight:450}.three thead th{border:0;font-size:15px;opacity:.8;padding-block:4px}
 .three td{font-weight:650;color:#9fe3d2}.three td.no{color:#ff9a80}
@@ -105,7 +105,8 @@ footer.band{padding-block:clamp(60px,7vw,100px) 36px}.end{font:700 30px/1 var(--
 @media(max-width:1020px){.nav{position:fixed;inset:0;z-index:-1;flex-direction:column;justify-content:center;gap:6px;padding:0 max(8vw,24px);background:var(--mint);visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}.nav a{font:400 32px/1.2 var(--serif);color:var(--ink)}
 .menu .nav{visibility:visible;opacity:1}#menu{display:block;margin-left:-12px}.menu .top,.menu .top .brand,.menu .top #menu{color:var(--ink)}.menu #menu i:first-child{transform:translateY(4.5px) rotate(45deg)}.menu #menu i:last-child{transform:translateY(-4.5px) rotate(-45deg)}}
 .phone .panel,.phone .playbox,.phone .hellobox{align-items:flex-start;padding-top:86px}.phone .say,.phone .hud,.phone .mail{width:auto;max-width:620px}
-@media(max-width:859px){.playbox,.hellobox{align-items:flex-start;padding-top:86px}.hud,.mail{width:auto;max-width:620px}
+@media(max-width:859px){.panel{align-items:flex-start;padding-top:86px}.panel .say,.panel:first-of-type .say{width:auto;max-width:620px}
+.playbox,.hellobox{align-items:flex-start;padding-top:86px}.hud,.mail{width:auto;max-width:620px}
 .cols,.rounds,.two,.fine ul{grid-template-columns:minmax(0,1fr)}
 .tr{grid-template-columns:minmax(0,1fr);gap:10px}.tr.head{display:none}.tr>span::before{flex:0 0 38px;font-size:15px;color:var(--soft)}.tr>span:nth-child(2)::before{content:"Trap"}.tr>span:nth-child(3)::before{content:"Twin"}.tr em{font-size:20px;min-width:74px;text-align:right}.tr>span .runs,.tr>span:last-child .runs{grid-template-columns:repeat(16,minmax(0,1fr));max-width:none;gap:3px}
 .round .pile{margin-top:14px;height:112px;padding-top:0}.pile i{height:88px}.hellobox{min-height:112svh;padding:0;display:block}.phone .hellobox{padding:0}.mail,.phone .mail{max-width:none;background:var(--plum);padding:86px 18px 28px}

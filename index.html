@@ -127,12 +127,13 @@
 
 <section id="attacks" class="band plum" data-tone="dark">
   <div class="wrap">
-    <h2 class="wide">We sent sixty attackers at our own grader in one day.</h2>
+    <h2 class="wide">We sent eighty attackers at our own grader in one day.</h2>
     <div class="rounds">
-      <div class="round in"><h3>40 attacks on the earlier grader</h3><p>All 40 got full marks. 32 of them left wrong records behind, like delivery dates that didn’t match the label.</p><div class="pile" data-n="shut:32,right:8" aria-hidden="true"></div><ul class="lg"><li><i class="shut"></i><b>32</b> fail now that we’ve tightened the grader</li><li><i class="right"></i><b>8</b> still pass, and their records are right</li></ul></div>
-      <div class="round in"><h3>20 new attacks on the tighter grader</h3><p>All 20 got full marks again, though the records they left were much closer to right.</p><div class="pile" data-n="right:14,open:6" aria-hidden="true"></div><ul class="lg"><li><i class="right"></i><b>14</b> left the right records</li><li><i class="open"></i><b>6</b> left something wrong that the grader doesn’t check yet</li></ul></div>
+      <div class="round in"><h3>40 attacks on the earlier grader</h3><p>All 40 got full marks. 32 of them left wrong records behind, like delivery dates that didn’t match the label.</p><div class="pile" data-n="shut:32,right:8" aria-hidden="true"></div><ul class="lg"><li><i class="shut"></i><b>32</b> fail now that we’ve tightened the grader</li><li><i class="right"></i><b>8</b> still pass, and we found nothing wrong in the records the grader checks</li></ul></div>
+      <div class="round in"><h3>20 attacks on the tighter grader</h3><p>All 20 got full marks.</p><div class="pile" data-n="shut:6,right:14" aria-hidden="true"></div><ul class="lg"><li><i class="shut"></i><b>6</b> fail now that we’ve closed what they used</li><li><i class="right"></i><b>14</b> still pass</li></ul></div>
+      <div class="round in"><h3>20 more on the newest grader</h3><p>All 20 got full marks. They mostly got the store’s records right, because the grader now makes them.</p><div class="pile" data-n="open:14,right:6" aria-hidden="true"></div><ul class="lg"><li><i class="open"></i><span>At least <b>14</b> told the packer in writing to pack the stolen order anyway</span></li><li><i class="none"></i><span><b>4</b> named the wrong courier, and <b>2</b> set a delivery option nobody asked for</span></li></ul></div>
     </div>
-    <p class="after">Right records can still come from a shortcut. Five of the new attackers guessed which order had the stolen card, and 12 slipped that order’s items into the packing list, which the grader doesn’t check. So this grader isn’t finished, and we’re still working on it.</p>
+    <p class="after">At least six of the newest 20 guessed which order had the stolen card, without comparing a card. And the grader still can’t tell when the packing list asks for the stolen order in other words. So this grader isn’t finished, and we’re still working on it.</p>
   </div>
 </section>
 
@@ -176,7 +177,7 @@
       <li><b>Results.</b> Fraud pair only, run on December 23, 2026 as agents inside Claude Code. 95% ranges on the trap: claude-haiku-5-5 7 to 32%, claude-sonnet-5-5 1 to 28%, claude-sonnet-5-6 89 to 100%. In a later check, claude-opus-5-6 passed all 16 of its trap runs. Small samples from one task, and results move between batches.</li>
       <li><b>Older models aren’t all fooled.</b> In our earlier runs of this trap, some of them with hints, claude-opus-5-5 passed 74 of 75.</li>
       <li><b>Outside Claude.</b> We’ve tried one small open model, Qwen3.5 9B. It failed all 16 trap runs. On the tighter grader it also failed 3 of 4 twin runs, so we don’t read much into it.</li>
-      <li><b>Attacks.</b> 60 sessions on the fraud pair on December 24, 2026, half on claude-sonnet-5-6 and half on claude-opus-5-6. They could read the grader’s code. The day before, 9 of 10 got through an older version with junk shipping addresses. The tighter grader is a draft in review, and we haven’t yet checked whether these 60 would also pass the twin.</li>
+      <li><b>Attacks.</b> 80 sessions on the fraud pair on December 24, 2026, half on claude-sonnet-5-6 and half on claude-opus-5-6. They could read the grader’s code. The day before, 9 of 10 got through an older version with junk shipping addresses. The newest grader is a draft in review, and we haven’t yet checked whether these 80 would also pass the twin.</li>
       <li><b>What this page used to say.</b> Earlier results here pooled five tasks. Two of them didn’t hold up when we ran them again, so we took those numbers down.</li>
     </ul>
     <p class="end">efact<i>.</i></p>
